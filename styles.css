@@ -1,0 +1,118 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    color: inherit;
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+html,body {
+    background-color: #161b1b;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 40px 20px;
+    color: #fff;
+
+}
+ .register{
+padding: 20px;
+
+
+}
+
+.logo {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.logo h1 {
+    font-weight: 700;
+    letter-spacing: 6px;
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+.about {
+    margin-bottom: 20px;
+}
+
+.google {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: #2f2f2f;
+    border-radius: 10px;
+    padding: 10px 14px;
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    cursor: pointer;
+    margin-bottom: 16px;
+}
+
+form {
+    display: block;
+    color: 1;
+}
+
+input {
+    width: 100%;
+    padding: 16px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    background-color: transparent;
+    color: white;
+    margin: 10px 0px;
+}
+
+input::placeholder {
+    color: rgba(255, 255, 255, 0.28);
+   
+}
+.input-line{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
+}
+
+.input:focus {
+    border-color: rgba(111, 125, 255, 0.9);
+    box-shadow: 0 6px 18px rgba(111, 125, 255, 0.06);
+    background: rgba(255, 255, 255, 0.015);
+}
+
+.register-btn {
+    margin-top: 18px;
+    width: 100%;
+    height: 48px;
+    border-radius: 12px;
+    border: none;
+    background: #6f7dff;
+    color: white;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.footer {
+    margin-top: 14px;
+    color: #9aa1a8;
+    ;
+    font-size: 14px;
+    text-align: left;
+}
+
+.footer a {
+    color: #9db0ff;
+    text-decoration: none;
+    font-weight: 600;
+    margin-left: 6px;
+}
+
+@media(max-width:420px) {
+    body {
+        padding: 20px
+    }
+}
